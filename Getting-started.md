@@ -23,4 +23,4 @@ Now in your Dart code, you can use:
 import 'package:equinox/equinox.dart';
 ```
 
-Now you can proceed with other tutorials, such as [Configuring EquinoxApp](https://github.com/kekland/equinox/wiki/Configuring-EquinoxApp)
+Now you can proceed with other tutorials, such as [Configuring EquinoxApp](Configuring EquinoxApp)
