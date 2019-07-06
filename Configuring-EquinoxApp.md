@@ -28,7 +28,7 @@ return EquinoxApp(
 
 Notice that `theme` parameter has changed. Equinox uses its own theming system, so you will have to change that too.
 
-Well, that's not all of it. You can use all of your widgets straight away, but still there is one more thing. Remember `Scaffold`? Well, Equinox uses its own widget called `EqLayout`. It provides some features such as `appBar`, `theme`, etc.
+Well, that's almost it. You can use all of your widgets straight away, but still there is one more thing. Remember `Scaffold`? Well, Equinox uses its own widget called `EqLayout`. It provides some features such as `appBar`, `theme`, etc.
 
 ```dart
 return EqLayout(
