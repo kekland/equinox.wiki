@@ -6,3 +6,4 @@
 ## Widgets
 - [[Button|Button]]
 - [[Card|Card]]
+- [[Spinner|Spinner]]
