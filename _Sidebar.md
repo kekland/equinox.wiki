@@ -1,4 +1,4 @@
-## Getting startedhttps://github.com/kekland/equinox/wiki/_new
+## Getting started
 - [[Home|Home]]
 - [[Getting started|Getting-started]]
 - [[Configuring EquinoxApp|Configuring-EquinoxApp]]
