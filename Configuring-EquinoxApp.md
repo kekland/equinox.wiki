@@ -20,7 +20,7 @@ Now it should be like this:
 
 ```dart
 return EquinoxApp(
-  theme: Themes.darkTheme, //Or Themes.defaultTheme
+  theme: EqThemes.defaultDarkTheme, //Or EqThemes.defaultLightTheme
   title: 'Flutter Demo',
   home: HomePage(),
 );
